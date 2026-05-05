@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Allulu Alkheraiji | Data Analysis Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  * { font-family: 'Poppins', sans-serif; }
+  body {
+    background: linear-gradient(135deg, #fdf2f8 0%, #f5f3ff 50%, #fce7f3 100%);
+    min-height: 100vh;
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, #c084fc 0%, #f472b6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 8px 32px rgba(192, 132, 252, 0.15);
+  }
+  .hover-lift { transition: all 0.3s ease; }
+  .hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(244, 114, 182, 0.25);
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #c084fc 0%, #f472b6 100%);
+    transition: all 0.3s;
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(244, 114, 182, 0.4);
+  }
+  .nav-dock {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 10px 40px rgba(192, 132, 252, 0.25);
+  }
+  .nav-dock a.active {
+    background: linear-gradient(135deg, #c084fc 0%, #f472b6 100%);
+    color: white;
+  }
+  .skill-dot { background: linear-gradient(135deg, #c084fc 0%, #f472b6 100%); }
+  section { scroll-margin-top: 80px; }
+  .fade-in { animation: fadeIn 0.8s ease-out; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.5;
+    z-index: -1;
+  }
+  .project-thumb {
+    background: linear-gradient(135deg, #fbcfe8 0%, #ddd6fe 100%);
+  }
+</style>
+</head>
+<body class="text-gray-800">
+
+<div class="blob" style="background: #f9a8d4; width: 300px; height: 300px; top: 10%; left: -100px;"></div>
+<div class="blob" style="background: #c4b5fd; width: 400px; height: 400px; top: 40%; right: -150px;"></div>
+<div class="blob" style="background: #fbcfe8; width: 350px; height: 350px; bottom: 10%; left: 20%;"></div>
+
+<!-- Header -->
+<header class="fixed top-0 left-0 right-0 z-50 px-6 py-4 backdrop-blur-md bg-white/40">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <h1 class="text-xl font-bold gradient-text">Allulu Alkheraiji</h1>
+    <nav class="hidden md:flex gap-8 text-sm font-medium">
+      <a href="#home" class="hover:text-pink-500 transition">Home</a>
+      <a href="#about" class="hover:text-pink-500 transition">About</a>
+      <a href="#experience" class="hover:text-pink-500 transition">Experience</a>
+      <a href="#work" class="hover:text-pink-500 transition">Work</a>
+      <a href="#skills" class="hover:text-pink-500 transition">Skills</a>
+      <a href="#contact" class="hover:text-pink-500 transition">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20 relative">
+  <div class="max-w-4xl mx-auto text-center fade-in">
+    <div class="flex justify-center gap-4 mb-8">
+      <a href="https://linkedin.com/in/allulu-alkheraiji-9a6834273" target="_blank" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover-lift">
+        <i class="fab fa-linkedin-in text-purple-500"></i>
+      </a>
+      <a href="mailto:allulualkheraiji@gmail.com" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover-lift">
+        <i class="fas fa-envelope text-pink-500"></i>
+      </a>
+      <a href="tel:0536127504" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover-lift">
+        <i class="fas fa-phone text-purple-500"></i>
+      </a>
+    </div>
+    <p class="text-lg text-gray-600 mb-4">Hello, I'm</p>
+    <h1 class="text-6xl md:text-7xl font-extrabold gradient-text mb-6">Allulu Alkheraiji</h1>
+    <p class="text-xl text-gray-600 mb-4 max-w-2xl mx-auto font-medium">
+      Data Analyst | SQL & Power BI
+    </p>
+    <p class="text-base text-gray-500 mb-10 max-w-2xl mx-auto">
+      Turning raw data into clear insights, reliable dashboards, and smarter decisions.
+    </p>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <a href="#work" class="btn-primary text-white px-8 py-3 rounded-full font-medium shadow-lg">
+        See My Work
+      </a>
+      <a href="#about" class="px-8 py-3 rounded-full font-medium glass-card hover-lift">
+        About Me
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-20 px-6 relative">
+  <div class="max-w-5xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">Get to know me</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">About Me</h2>
+
+    <div class="glass-card rounded-2xl p-8 md:p-12 mb-8">
+      <p class="text-gray-700 leading-relaxed text-lg mb-5">
+        I'm an Information Technology graduate with a strong interest in
+        <span class="gradient-text font-semibold">data analysis, business intelligence, and quality-driven insights</span>.
+        I enjoy working with data from the first step — understanding the structure, cleaning and preparing it,
+        writing SQL queries, and transforming it into dashboards that help people understand performance clearly.
+      </p>
+      <p class="text-gray-700 leading-relaxed text-lg mb-5">
+        Through my academic and practical experience, I worked on relational databases, SQL analysis, Power BI dashboards,
+        KPI tracking, and software quality validation. My background in quality assurance at
+        <span class="font-semibold text-purple-600">SDAIA — Tawakkalna</span> helped me develop strong attention to detail,
+        test data carefully, validate system behavior, and identify issues that affect user experience and reporting accuracy.
+      </p>
+      <p class="text-gray-700 leading-relaxed text-lg">
+        I care about clarity, accuracy, and practical impact. For me, data analysis is not only about charts —
+        it is about asking the right questions, finding patterns, validating results, and presenting insights in a way
+        that supports better business decisions.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+        <div class="w-14 h-14 mx-auto rounded-full btn-primary flex items-center justify-center mb-4">
+          <i class="fas fa-chart-line text-white text-xl"></i>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Insight-Oriented</h3>
+        <p class="text-gray-600 text-sm">I focus on turning numbers into meaningful business insights.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+        <div class="w-14 h-14 mx-auto rounded-full btn-primary flex items-center justify-center mb-4">
+          <i class="fas fa-database text-white text-xl"></i>
+        </div>
+        <h3 class="font-bold text-lg mb-2">SQL-Focused</h3>
+        <p class="text-gray-600 text-sm">I work with relational data, joins, aggregations, and reporting views.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+        <div class="w-14 h-14 mx-auto rounded-full btn-primary flex items-center justify-center mb-4">
+          <i class="fas fa-check-double text-white text-xl"></i>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Quality-Minded</h3>
+        <p class="text-gray-600 text-sm">I validate results carefully and care about accuracy and consistency.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">My Journey</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">Experience & Education</h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass-card rounded-2xl p-8 hover-lift">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-full btn-primary flex items-center justify-center">
+            <i class="fas fa-briefcase text-white"></i>
+          </div>
+          <span class="text-sm text-gray-500">Jan 2026 – May 2026</span>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Quality Assurance Intern</h3>
+        <p class="text-pink-500 font-medium mb-4">Saudi Data & AI Authority (SDAIA) — Tawakkalna</p>
+        <ul class="text-gray-600 text-sm space-y-2">
+          <li class="flex gap-2"><i class="fas fa-check-circle text-purple-400 mt-1"></i> Designed and executed test cases for Tawakkalna and Wakeb features using Azure DevOps</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-purple-400 mt-1"></i> Performed regression testing to validate feature stability, UI behavior, and system responses</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-purple-400 mt-1"></i> Conducted API validation using Postman and Swagger, including request and response verification</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-purple-400 mt-1"></i> Documented defects clearly with expected results, actual results, screenshots, and reproduction steps</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-purple-400 mt-1"></i> Supported data and event validation for analytics tracking, Firebase events, and KPI measurement plans</li>
+        </ul>
+      </div>
+
+      <div class="glass-card rounded-2xl p-8 hover-lift">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-full btn-primary flex items-center justify-center">
+            <i class="fas fa-graduation-cap text-white"></i>
+          </div>
+          <span class="text-sm text-gray-500">Aug 2022 – May 2026</span>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Bachelor of Information Technology</h3>
+        <p class="text-pink-500 font-medium mb-4">Princess Nourah bint Abdulrahman University</p>
+        <div class="flex items-center gap-2 mb-4 flex-wrap">
+          <span class="px-3 py-1 rounded-full bg-purple-100 text-purple-600 text-sm font-medium">GPA: 4.80 / 5.00</span>
+        </div>
+        <p class="text-gray-600 text-sm">
+          Built a strong foundation in databases, SQL, data analysis, business intelligence, software testing,
+          and system design — combining technical knowledge with analytical thinking and clear communication.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Work -->
+<section id="work" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">Featured Work</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-4">Data & Quality Projects</h2>
+    <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+      A selection of data analysis, database, dashboard, and quality assurance work that demonstrates my ability to analyze, validate, and communicate insights.
+    </p>
+
+    <!-- Project 1 -->
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12">
+          <div class="text-center text-white">
+            <i class="fas fa-chart-column text-6xl mb-4"></i>
+            <div class="flex gap-4 justify-center text-sm font-semibold">
+              <div><div class="text-2xl">SQL</div><div>Analysis</div></div>
+              <div><div class="text-2xl">BI</div><div>Dashboard</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-medium">Data Analysis</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-medium">PostgreSQL</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-medium">Power BI</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Client Services Performance Analysis</h3>
+          <p class="text-purple-500 font-medium text-sm mb-3">From relational data to interactive business intelligence dashboard</p>
+          <p class="text-gray-600 text-sm mb-4">
+            Analyzed a client services database using PostgreSQL, joined multiple related tables, and calculated key
+            performance indicators such as total revenue, total hours, average hourly rate, and revenue per hour.
+            Built a denormalized reporting view and connected the dataset to Power BI to visualize revenue trends,
+            department and region performance, and top client contribution.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">PostgreSQL</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Power BI</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">KPI Calculation</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Data Modeling</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Dashboard Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex md:flex-row-reverse">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12">
+          <div class="text-center text-white">
+            <i class="fas fa-database text-6xl mb-4"></i>
+            <div class="text-sm font-semibold">ERD · SQL · Queries</div>
+          </div>
+        </div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-medium">Database</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-medium">Oracle SQL</span>
+            <span class="text-xs text-gray-500">Academic Project</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Vox Cinemas Database System</h3>
+          <p class="text-purple-500 font-medium text-sm mb-3">Designing and querying a relational database system</p>
+          <p class="text-gray-600 text-sm mb-4">
+            Designed a relational database system for cinema booking operations, including customer registration,
+            ticket booking, movie halls, payments, and customer-movie relationships. Created an ERD, mapped it into
+            a relational schema, identified primary and foreign keys, created database tables using DDL commands,
+            inserted sample data, and executed SQL queries using WHERE, GROUP BY, HAVING, joins, and subqueries.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">ERD Design</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Relational Schema</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">DDL & DML</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">SQL Queries</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Oracle SQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12">
+          <div class="text-center text-white">
+            <i class="fas fa-chart-pie text-6xl mb-4"></i>
+            <div class="flex gap-4 justify-center text-sm font-semibold">
+              <div><div class="text-2xl">5</div><div>KPIs</div></div>
+              <div><div class="text-2xl">14</div><div>Events</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-medium">Analytics</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-medium">Firebase</span>
+            <span class="text-xs text-gray-500">SDAIA</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Digital Engagement Measurement Plan</h3>
+          <p class="text-purple-500 font-medium text-sm mb-3">Defining KPIs and events to measure feature performance</p>
+          <p class="text-gray-600 text-sm mb-4">
+            Built a structured analytics measurement plan to evaluate digital engagement behavior. Defined KPIs,
+            mapped Firebase events to user journeys, and organized the tracking logic to help teams understand
+            adoption, interaction rates, and areas for improvement. The work strengthened my ability to connect
+            business questions with measurable data signals.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">KPI Definition</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Firebase Events</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Behavioral Analytics</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Reporting Logic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex md:flex-row-reverse">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12">
+          <div class="text-center text-white">
+            <i class="fas fa-check-double text-6xl mb-4"></i>
+            <div class="text-sm font-semibold">Test Cases · Regression · Defects</div>
+          </div>
+        </div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-medium">Quality Assurance</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-medium">SDAIA — Tawakkalna</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">Tawakkalna Quality Assurance Work</h3>
+          <p class="text-purple-500 font-medium text-sm mb-3">Validating features, data behavior, and system reliability</p>
+          <p class="text-gray-600 text-sm mb-4">
+            Created and executed test cases for multiple Tawakkalna and Wakeb features, performed regression testing,
+            verified UI and API behavior, and reported defects with clear evidence. This experience developed my
+            analytical mindset by requiring careful comparison between expected and actual results, structured issue
+            investigation, and accurate documentation.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Azure DevOps</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Regression Testing</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Postman</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Swagger</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Defect Reporting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift">
+      <div class="md:flex">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12">
+          <div class="text-center text-white">
+            <i class="fas fa-robot text-6xl mb-4"></i>
+            <div class="text-sm font-semibold">Dataset · Evaluation · Scoring</div>
+          </div>
+        </div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-medium">AI Evaluation</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-medium">Dataset Preparation</span>
+            <span class="text-xs text-gray-500">SDAIA</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-2">AI Assistant Evaluation Dataset</h3>
+          <p class="text-purple-500 font-medium text-sm mb-3">Preparing structured prompts and grading criteria</p>
+          <p class="text-gray-600 text-sm mb-4">
+            Contributed to preparing a structured evaluation dataset for an AI assistant by organizing prompts,
+            conversation IDs, expected answer requirements, and grading instructions. Helped define quality dimensions
+            such as accuracy, completeness, relevance, clarity, consistency, and goal achievement to support more
+            reliable model evaluation.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Dataset Preparation</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">AI Evaluation</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Rubric Design</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/60">Quality Metrics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">What I bring</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">Skills & Tools</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-card rounded-2xl p-8">
+        <div class="text-center mb-6">
+          <i class="fas fa-chart-simple text-3xl gradient-text"></i>
+          <h3 class="text-xl font-bold mt-2">Data Analysis</h3>
+        </div>
+        <div class="space-y-3 text-sm">
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> SQL Querying</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Data Cleaning & Preparation</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Joins, Aggregations & Subqueries</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> KPI Definition & Calculation</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Trend & Performance Analysis</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Data Visualization</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Dashboard Storytelling</div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-8">
+        <div class="text-center mb-6">
+          <i class="fas fa-toolbox text-3xl gradient-text"></i>
+          <h3 class="text-xl font-bold mt-2">Tools</h3>
+        </div>
+        <div class="space-y-3 text-sm">
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Power BI</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> PostgreSQL</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Oracle SQL</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Excel</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Firebase Analytics</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Azure DevOps</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Postman & Swagger</div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-8">
+        <div class="text-center mb-6">
+          <i class="fas fa-heart text-3xl gradient-text"></i>
+          <h3 class="text-xl font-bold mt-2">Professional Skills</h3>
+        </div>
+        <div class="space-y-3 text-sm">
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Analytical Thinking</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Problem-Solving</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Attention to Detail</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Data Accuracy Validation</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Clear Documentation</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Cross-Team Collaboration</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Business Communication</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="mt-12">
+      <h3 class="text-2xl font-bold text-center mb-6">Certifications</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fab fa-microsoft text-purple-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Azure AI Fundamentals</p>
+          <p class="text-xs text-gray-500">Microsoft</p>
+        </div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fas fa-chart-bar text-pink-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Data Modeling in Power BI</p>
+          <p class="text-xs text-gray-500">Coursera · Microsoft</p>
+        </div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fas fa-database text-purple-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Data Fundamentals</p>
+          <p class="text-xs text-gray-500">IBM</p>
+        </div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fas fa-palette text-pink-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Designing UI/UX</p>
+          <p class="text-xs text-gray-500">Coursera · IBM</p>
+        </div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fas fa-brain text-purple-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Intro to Modern AI</p>
+          <p class="text-xs text-gray-500">Cisco</p>
+        </div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fas fa-network-wired text-pink-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Intro to Networks</p>
+          <p class="text-xs text-gray-500">Cisco</p>
+        </div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fas fa-server text-purple-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Database Foundations</p>
+          <p class="text-xs text-gray-500">Oracle</p>
+        </div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift">
+          <i class="fab fa-java text-pink-500 mb-2 text-xl"></i>
+          <p class="text-xs font-medium">Java Foundations</p>
+          <p class="text-xs text-gray-500">Oracle</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Languages -->
+    <div class="mt-12">
+      <h3 class="text-2xl font-bold text-center mb-6">Languages</h3>
+      <div class="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+        <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+          <div class="w-12 h-12 mx-auto rounded-full btn-primary flex items-center justify-center mb-3">
+            <i class="fas fa-language text-white"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-1">Arabic</h4>
+          <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-medium">Native</span>
+        </div>
+        <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+          <div class="w-12 h-12 mx-auto rounded-full btn-primary flex items-center justify-center mb-3">
+            <i class="fas fa-globe text-white"></i>
+          </div>
+          <h4 class="font-bold text-lg mb-1">English</h4>
+          <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600 font-medium">Fluent</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">Let's connect</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">Contact Me</h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="text-2xl font-bold text-center mb-6">Talk to me</h3>
+        <div class="space-y-4">
+          <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+            <i class="fas fa-envelope text-2xl text-pink-500 mb-3"></i>
+            <h4 class="font-bold mb-1">Email</h4>
+            <p class="text-sm text-gray-600 mb-3">allulualkheraiji@gmail.com</p>
+            <a href="mailto:allulualkheraiji@gmail.com" class="text-purple-500 text-sm font-medium hover:underline">
+              Write Me <i class="fas fa-play text-xs"></i>
+            </a>
+          </div>
+          <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+            <i class="fas fa-phone text-2xl text-purple-500 mb-3"></i>
+            <h4 class="font-bold mb-1">Call</h4>
+            <p class="text-sm text-gray-600 mb-3">0536127504</p>
+            <a href="tel:0536127504" class="text-pink-500 text-sm font-medium hover:underline">
+              Call Now <i class="fas fa-play text-xs"></i>
+            </a>
+          </div>
+          <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+            <i class="fab fa-linkedin text-2xl text-purple-500 mb-3"></i>
+            <h4 class="font-bold mb-1">LinkedIn</h4>
+            <p class="text-sm text-gray-600 mb-3">allulu-alkheraiji</p>
+            <a href="https://linkedin.com/in/allulu-alkheraiji-9a6834273" target="_blank" class="text-pink-500 text-sm font-medium hover:underline">
+              Connect <i class="fas fa-play text-xs"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-2xl font-bold text-center mb-6">Write Me your Message</h3>
+        <form class="space-y-4">
+          <div class="glass-card rounded-2xl p-4">
+            <label class="text-xs text-gray-500">Name</label>
+            <input type="text" placeholder="Enter name" class="w-full bg-transparent outline-none mt-1 text-gray-800 placeholder-gray-400"/>
+          </div>
+          <div class="glass-card rounded-2xl p-4">
+            <label class="text-xs text-gray-500">Mail</label>
+            <input type="email" placeholder="Enter email" class="w-full bg-transparent outline-none mt-1 text-gray-800 placeholder-gray-400"/>
+          </div>
+          <div class="glass-card rounded-2xl p-4">
+            <label class="text-xs text-gray-500">Message</label>
+            <textarea placeholder="Write your Message" rows="6" class="w-full bg-transparent outline-none mt-1 text-gray-800 placeholder-gray-400 resize-none"></textarea>
+          </div>
+          <button type="submit" class="btn-primary text-white px-8 py-3 rounded-full font-medium shadow-lg">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="mt-20 py-12 px-6" style="background: linear-gradient(135deg, #f9a8d4 0%, #c4b5fd 100%);">
+  <div class="max-w-6xl mx-auto text-center text-white">
+    <h3 class="text-3xl font-bold mb-6">Allulu Alkheraiji</h3>
+    <div class="flex justify-center gap-6 mb-6 text-sm flex-wrap">
+      <a href="#home" class="hover:text-pink-100">Home</a>
+      <a href="#about" class="hover:text-pink-100">About</a>
+      <a href="#work" class="hover:text-pink-100">Work</a>
+      <a href="#skills" class="hover:text-pink-100">Skills</a>
+      <a href="#contact" class="hover:text-pink-100">Contact</a>
+    </div>
+    <p class="text-sm opacity-80">© 2026 Allulu Alkheraiji. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Dock -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 nav-dock rounded-full px-4 py-3 flex gap-2 z-50">
+  <a href="#home" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-100 transition" data-section="home">
+    <i class="fas fa-home text-gray-600"></i>
+  </a>
+  <a href="#about" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-100 transition" data-section="about">
+    <i class="fas fa-user text-gray-600"></i>
+  </a>
+  <a href="#work" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-100 transition" data-section="work">
+    <i class="fas fa-briefcase text-gray-600"></i>
+  </a>
+  <a href="#skills" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-100 transition" data-section="skills">
+    <i class="fas fa-code text-gray-600"></i>
+  </a>
+  <a href="#contact" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-purple-100 transition" data-section="contact">
+    <i class="fas fa-comment text-gray-600"></i>
+  </a>
+</div>
+
+<script>
+  const sections = document.querySelectorAll('section');
+  const dockLinks = document.querySelectorAll('.dock-link');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const top = section.offsetTop - 100;
+      if (scrollY >= top) current = section.id;
+    });
+    dockLinks.forEach(link => {
+      link.classList.remove('active');
+      const icon = link.querySelector('i');
+      icon.classList.remove('text-white');
+      icon.classList.add('text-gray-600');
+      if (link.dataset.section === current) {
+        link.classList.add('active');
+        icon.classList.add('text-white');
+        icon.classList.remove('text-gray-600');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
